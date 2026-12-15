@@ -74,10 +74,9 @@ docker pull registry.gitlab.com/feng2208/a/php:8.4.19
 
 ### [postgres](https://github.com/feng2208/docker-images/pkgs/container/postgres)
 
-postgres:18.3
+postgres:16.16
 ```ruby
-docker pull ghcr.io/feng2208/postgres:18.3
-docker pull registry.gitlab.com/feng2208/a/postgres:18.3
+docker pull ghcr.io/feng2208/postgres:16.16
 ```
 
 ### [python](https://github.com/feng2208/docker-images/pkgs/container/python)
